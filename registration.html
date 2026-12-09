@@ -8,7 +8,11 @@
   </head>
   <body>
     <header class="page-header">
-      <img src="images/Balance.jpg" alt="Yin and Yang symbol representing balance" class="header-symbol" />
+      <img
+        src="images/Balance.jpg"
+        alt="Yin and Yang symbol representing balance"
+        class="header-symbol"
+      />
       <h1>Order Request</h1>
       <p>Send us your order details. Dummy details only.</p>
     </header>
@@ -18,15 +22,28 @@
       <a href="registration.html">ORDER REQUEST</a>
     </nav>
     <main>
-      <section class="intro-panel"><h2>Request Form</h2><p>Fields marked * are required. No account or password is needed.</p></section>
+      <section class="intro-panel">
+        <h2>Request Form</h2>
+        <p>Fields marked * are required. No account or password is needed.</p>
+      </section>
       <form id="booking-form" novalidate>
         <fieldset>
           <legend>01. Customer Details</legend>
           <label for="fullname">Full Name <span>*</span></label>
-          <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" />
+          <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder="Enter your full name"
+          />
           <span class="error" id="fullname-error"></span>
           <label for="email">Email Address <span>*</span></label>
-          <input type="text" id="email" name="email" placeholder="you@example.com" />
+          <input
+            type="text"
+            id="email"
+            name="email"
+            placeholder="you@example.com"
+          />
           <span class="error" id="email-error"></span>
           <div class="two-columns">
             <div>
@@ -54,13 +71,40 @@
           </select>
           <span class="error" id="city-error"></span>
           <div class="choice-grid">
-            <label class="choice"><input type="radio" name="delivery" value="Home delivery" checked /> Home delivery</label>
-            <label class="choice"><input type="radio" name="delivery" value="Pickup" /> Store pickup</label>
+            <label class="choice"
+              ><input
+                type="radio"
+                name="delivery"
+                value="Home delivery"
+                checked
+              />
+              Home delivery</label
+            >
+            <label class="choice"
+              ><input type="radio" name="delivery" value="Pickup" /> Store
+              pickup</label
+            >
           </div>
-          <p>Order options <span class="error" id="options-error" style="display:inline"></span></p>
-          <label class="check-choice"><input type="checkbox" name="options" value="Gift wrap" /> Gift wrap</label>
-          <label class="check-choice"><input type="checkbox" name="options" value="Include invoice" /> Include invoice</label>
-          <label class="check-choice"><input type="checkbox" name="options" value="SMS updates" /> SMS order updates</label>
+          <p>
+            Order options
+            <span
+              class="error"
+              id="options-error"
+              style="display: inline"
+            ></span>
+          </p>
+          <label class="check-choice"
+            ><input type="checkbox" name="options" value="Gift wrap" /> Gift
+            wrap</label
+          >
+          <label class="check-choice"
+            ><input type="checkbox" name="options" value="Include invoice" />
+            Include invoice</label
+          >
+          <label class="check-choice"
+            ><input type="checkbox" name="options" value="SMS updates" /> SMS
+            order updates</label
+          >
           <label for="comments">Comments</label>
           <textarea id="comments" name="comments" rows="4"></textarea>
           <small id="char-count">0 / 200</small>
@@ -79,7 +123,10 @@
     </main>
     <footer>
       <p>Created for Web Technologies assignment.</p>
-      <p>Avatar: The Last Airbender and its characters belong to their respective rights holders.</p>
+      <p>
+        Avatar: The Last Airbender and its characters belong to their respective
+        rights holders.
+      </p>
     </footer>
     <script src="registration.js"></script>
   </body>

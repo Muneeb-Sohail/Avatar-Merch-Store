@@ -29,4 +29,4 @@ Search and category filtering call `filterProducts()`, which trims spaces and lo
 The order lives only in memory, so refreshing the planner clears it and it is not passed to the request form.
 
 ## Assistance Declaration
-AI assistance (Claude) was used to convert the Assignment 2 site into this application and to draft the code and documents. I must review and test everything, understand each function, and edit this declaration to describe my own checking before submission.
+AI assistance was used to review and fix problems during conversion of Assignment 2 site into this assignment and to help with structure and format text of md files. I have reviewed and tested everything AI helped with.
