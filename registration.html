@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Avatar Merch Store | Order Request</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <img src="images/Balance.jpg" alt="Yin and Yang symbol representing balance" class="header-symbol" />
+      <h1>Order Request</h1>
+      <p>Send us your order details. Dummy details only.</p>
+    </header>
+    <nav>
+      <a href="index.html">HOME</a>
+      <a href="planner.html">ORDER PLANNER</a>
+      <a href="registration.html">ORDER REQUEST</a>
+    </nav>
+    <main>
+      <section class="intro-panel"><h2>Request Form</h2><p>Fields marked * are required. No account or password is needed.</p></section>
+      <form id="booking-form" novalidate>
+        <fieldset>
+          <legend>01. Customer Details</legend>
+          <label for="fullname">Full Name <span>*</span></label>
+          <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" />
+          <span class="error" id="fullname-error"></span>
+          <label for="email">Email Address <span>*</span></label>
+          <input type="text" id="email" name="email" placeholder="you@example.com" />
+          <span class="error" id="email-error"></span>
+          <div class="two-columns">
+            <div>
+              <label for="age">Age (16-65) <span>*</span></label>
+              <input type="text" id="age" name="age" inputmode="numeric" />
+              <span class="error" id="age-error"></span>
+            </div>
+            <div>
+              <label for="date">Preferred Delivery Date <span>*</span></label>
+              <input type="date" id="date" name="date" />
+              <span class="error" id="date-error"></span>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>02. Delivery Preferences</legend>
+          <label for="city">Delivery City <span>*</span></label>
+          <select id="city" name="city">
+            <option value="">Select a city</option>
+            <option value="Lahore">Lahore</option>
+            <option value="Karachi">Karachi</option>
+            <option value="Islamabad">Islamabad</option>
+            <option value="Peshawar">Peshawar</option>
+          </select>
+          <span class="error" id="city-error"></span>
+          <div class="choice-grid">
+            <label class="choice"><input type="radio" name="delivery" value="Home delivery" checked /> Home delivery</label>
+            <label class="choice"><input type="radio" name="delivery" value="Pickup" /> Store pickup</label>
+          </div>
+          <p>Order options <span class="error" id="options-error" style="display:inline"></span></p>
+          <label class="check-choice"><input type="checkbox" name="options" value="Gift wrap" /> Gift wrap</label>
+          <label class="check-choice"><input type="checkbox" name="options" value="Include invoice" /> Include invoice</label>
+          <label class="check-choice"><input type="checkbox" name="options" value="SMS updates" /> SMS order updates</label>
+          <label for="comments">Comments</label>
+          <textarea id="comments" name="comments" rows="4"></textarea>
+          <small id="char-count">0 / 200</small>
+          <span class="error" id="comments-error"></span>
+        </fieldset>
+
+        <div class="buttons">
+          <button type="submit">Send Order Request</button>
+          <button type="reset" class="reset-button">Reset Form</button>
+        </div>
+      </form>
+      <section id="confirmation" class="intro-panel" hidden>
+        <h2>Request Received</h2>
+        <ul id="confirmation-list"></ul>
+      </section>
+    </main>
+    <footer>
+      <p>Created for Web Technologies assignment.</p>
+      <p>Avatar: The Last Airbender and its characters belong to their respective rights holders.</p>
+    </footer>
+    <script src="registration.js"></script>
+  </body>
+</html>

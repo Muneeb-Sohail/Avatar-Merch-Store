@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Avatar Merch Store | Home</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <img src="images/Balance.jpg" alt="Yin and Yang symbol representing balance" class="header-symbol" />
+      <h1>Avatar Merch Store</h1>
+      <p>Water. Earth. Fire. Air. Wear your nation.</p>
+    </header>
+    <nav>
+      <a href="index.html">HOME</a>
+      <a href="planner.html">ORDER PLANNER</a>
+      <a href="registration.html">ORDER REQUEST</a>
+    </nav>
+    <main>
+      <section class="intro-panel">
+        <img src="images/Avatar.jpg" alt="Poster of Avatar Legends movie" class="hero-img" />
+        <h2>Gear from the Four Nations</h2>
+        <p>
+          Avatar Merch Store online shop. Browse apparel, collectibles and accessories, build an order with
+          quantities, get an instant quotation with discount and handling fee,
+          check it against your budget, then send an order request.
+        </p>
+        <button type="button" class="btn" onclick="alert('Welcome to the Avatar Merch Store! May your order stay in balance.')">Show welcome message</button>
+        <a class="btn secondary" href="planner.html">Open the order planner</a>
+      </section>
+
+      <section id="summary-section">
+        <h2>Product Summary</h2>
+        <div class="stats">
+          <div class="stat"><span>Available products</span><strong id="product-count">-</strong></div>
+          <div class="stat"><span>Lowest price (PKR)</span><strong id="lowest-price">-</strong></div>
+          <div class="stat"><span>Highest price (PKR)</span><strong id="highest-price">-</strong></div>
+        </div>
+      </section>
+
+     
+
+      <section>
+        <h2>The Four Elements</h2>
+        <div class="card-grid">
+          <article class="card"><img src="images/Water.jpg" alt="Water Tribe symbol" /><h3>WATER</h3><p>Adaptability, healing and patience.</p></article>
+          <article class="card"><img src="images/Earth.jpg" alt="Earth Kingdom symbol" /><h3>EARTH</h3><p>Strength, stability and endurance.</p></article>
+          <article class="card"><img src="images/Fire.jpg" alt="Fire Nation symbol" /><h3>FIRE</h3><p>Energy, willpower and passion.</p></article>
+          <article class="card"><img src="images/Air.jpg" alt="Air Nomads symbol" /><h3>AIR</h3><p>Freedom, peace and movement.</p></article>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>Created for Web Technologies assignment.</p>
+      <p>Avatar: The Last Airbender and its characters belong to their respective rights holders.</p>
+    </footer>
+    <script src="data.js"></script>
+    <script>
+      // Embedded JavaScript: summary calculated from data.js (nothing typed by hand)
+      const countEl = document.getElementById("product-count");
+      const lowEl = document.getElementById("lowest-price");
+      const highEl = document.getElementById("highest-price");
+      let lowest = products[0].price;
+      let highest = products[0].price;
+      for (let i = 1; i < products.length; i++) {
+        lowest = Math.min(lowest, products[i].price);
+        highest = Math.max(highest, products[i].price);
+      }
+      countEl.textContent = products.length;
+      lowEl.textContent = lowest.toFixed(2);
+      highEl.textContent = highest.toFixed(2);
+    </script>
+  </body>
+</html>

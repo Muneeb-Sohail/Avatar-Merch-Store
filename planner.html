@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Avatar Merch Store | Order Planner</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="page-header">
+      <img src="images/Balance.jpg" alt="Yin and Yang symbol representing balance" class="header-symbol" />
+      <h1>Order Planner</h1>
+      <p>Search merch, build an order and check your budget.</p>
+    </header>
+    <nav>
+      <a href="index.html">HOME</a>
+      <a href="planner.html">ORDER PLANNER</a>
+      <a href="registration.html">ORDER REQUEST</a>
+    </nav>
+    <main class="planner-layout">
+      <section class="intro-panel">
+        <h2>1. Browse Merch</h2>
+        <div class="toolbar">
+          <div><label for="search">Search by name</label><input type="text" id="search" placeholder="e.g. hoodie" /></div>
+          <div><label for="category">Category</label><select id="category"><option value="all">All categories</option></select></div>
+          <button type="button" class="btn secondary" id="reset-filters">Show full list</button>
+        </div>
+        <p id="no-results" class="msg info"></p>
+        <div class="table-wrap">
+          <table class="data" id="catalogue">
+            <thead><tr><th>Product</th><th>Category</th><th>Price (PKR)</th><th>In stock</th><th>Max qty</th><th>Qty</th><th></th></tr></thead>
+            <tbody id="catalogue-body"></tbody>
+          </table>
+        </div>
+        <p id="plan-message" class="msg" role="status"></p>
+      </section>
+
+      <section class="intro-panel">
+        <h2>2. Your Order</h2>
+        <p id="empty-plan" class="msg info">Your order is empty. Add a product above.</p>
+        <div class="table-wrap">
+          <table class="data" id="plan-table">
+            <thead><tr><th>Product</th><th>Qty</th><th>Unit price</th><th>Cost (PKR)</th><th></th></tr></thead>
+            <tbody id="plan-body"></tbody>
+          </table>
+        </div>
+        <button type="button" class="btn danger" id="clear-plan">Clear order</button>
+      </section>
+
+      <section class="intro-panel">
+        <h2>3. Quotation</h2>
+        <p id="quote-error" class="msg error"></p>
+        <dl class="quote-grid">
+          <dt>Distinct items</dt><dd id="q-items">0</dd>
+          <dt>Subtotal (PKR)</dt><dd id="q-subtotal">0.00</dd>
+          <dt id="q-discount-label">Discount (PKR)</dt><dd id="q-discount">0.00</dd>
+          <dt>Handling fee (PKR)</dt><dd id="q-service">0.00</dd>
+          <dt class="total">Final total (PKR)</dt><dd class="total" id="q-total">0.00</dd>
+        </dl>
+        <p><small id="rules-note"></small></p>
+      </section>
+
+      <section class="intro-panel">
+        <h2>4. Check Your Budget</h2>
+        <label for="budget">Budget (PKR)</label>
+        <input type="text" id="budget" inputmode="decimal" placeholder="e.g. 100000" />
+        <p id="budget-result" class="msg" role="status"></p>
+      </section>
+    </main>
+    <footer>
+      <p>Created for Web Technologies assignment.</p>
+      <p>Avatar: The Last Airbender and its characters belong to their respective rights holders.</p>
+    </footer>
+    <script src="data.js"></script>
+    <script src="planner.js"></script>
+  </body>
+</html>
